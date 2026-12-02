@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Scalable Async Job Queue & File Processing Engine
 
 Upload a CSV, get an instant `202 Accepted`, and watch it get cleaned and summarised in the background with live progress, automatic retries, and a dead letter queue (DLQ) with one-click manual retry.
@@ -114,6 +113,3 @@ All settings live in `.env.example` (rate limit, upload size, worker concurrency
 - DB write + enqueue are not one atomic transaction (see "outbox pattern" in `INTERVIEW_GUIDE.md`).
 - Every error is retried, including permanent ones (a malformed CSV will never succeed). That is deliberate here so retries/DLQ are demonstrable; production would classify errors and fail permanent ones immediately.
 - JWT is kept in `localStorage` and passed to SSE via query string; see the guide for the hardened alternatives.
-=======
-# job-queue-engine
->>>>>>> 8a88a83607facdb8a52d74b6535e15e340436cff
